@@ -64,8 +64,6 @@ mesh = SubResource("SphereMesh_ssg37")
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
 
 [node name="BooleanToTexture" parent="XROrigin3D/XRController3D Left/Display128x64Lite/Code" parent_id_path=PackedInt32Array(1860853132, 758406657) index="2" unique_id=696419427]
-color_on = Color(0.13725491, 0.13725491, 0.13725491, 1)
-color_off = Color(1, 0.53333336, 0.2, 1)
 material_duplicated = SubResource("StandardMaterial3D_ak5ah")
 
 [node name="XRController3D Right" type="XRController3D" parent="XROrigin3D" unique_id=1127239089]
@@ -83,8 +81,6 @@ metadata/_custom_type_script = "uid://bb5opb34houmb"
 transform = Transform3D(1, 0, 0, 0, 0.6378542, -0.7701571, 0, 0.7701571, 0.6378542, 0, 0.10062885, -0.53855515)
 
 [node name="BooleanToTexture" parent="QuadDisplay128x64Lite/Code" parent_id_path=PackedInt32Array(451418815, 1453245989) index="2" unique_id=198135509]
-color_on = Color(0.13725491, 0.13725491, 0.13725491, 1)
-color_off = Color(1, 0.53333336, 0.2, 1)
 material_duplicated = SubResource("StandardMaterial3D_4l78t")
 
 [node name="Code" type="Node" parent="." unique_id=1418273322 node_paths=PackedStringArray("screens", "layers", "add_scripts_in_node_childrens")]

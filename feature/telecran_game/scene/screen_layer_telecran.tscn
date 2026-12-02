@@ -34,8 +34,6 @@ albedo_texture = SubResource("ImageTexture_5fu6d")
 screen_state = SubResource("Resource_reh0a")
 
 [node name="BooleanToTexture" parent="Display128x64Lite/Code" parent_id_path=PackedInt32Array(1860853132, 758406657) index="2" unique_id=696419427]
-color_on = Color(0.13725491, 0.13725491, 0.13725491, 1)
-color_off = Color(1, 0.53333336, 0.2, 1)
 material_duplicated = SubResource("StandardMaterial3D_bg5wh")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1351718638]

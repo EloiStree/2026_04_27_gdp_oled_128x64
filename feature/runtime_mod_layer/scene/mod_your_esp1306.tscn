@@ -32,8 +32,6 @@ albedo_texture = SubResource("ImageTexture_anbd2")
 transform = Transform3D(0.8866579, 0.32335594, -0.3305733, -0.30298313, 0.9462774, 0.11296143, 0.34934077, 0, 0.93699574, 0.13512993, -0.04617575, -0.36193848)
 
 [node name="BooleanToTexture" parent="Display128x64Lite/Code" parent_id_path=PackedInt32Array(1860853132, 758406657) index="2" unique_id=696419427]
-color_on = Color(0.13725491, 0.13725491, 0.13725491, 1)
-color_off = Color(1, 0.53333336, 0.2, 1)
 material_duplicated = SubResource("StandardMaterial3D_h51hl")
 
 [node name="SSD1306ModLiteRunLayerBuilder" type="Node" parent="Display128x64Lite" unique_id=1921695565 node_paths=PackedStringArray("screens", "layers")]
