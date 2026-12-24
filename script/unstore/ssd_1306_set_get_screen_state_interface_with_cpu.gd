@@ -100,6 +100,21 @@ func inverse_boolean_vertically():
 			array[bottom_index] = temp
 
 
+func set_value_with_1d_packed_byte_array(pack: PackedByteArray):
+	var boolean_array: Array[bool] = get_value_as_1d_array_reference()
+
+	for i in range(SCREEN_SIZE):
+		var byte_index: int = i / 8
+		var bit_index: int = 7 - (i % 8)
+		if byte_index < pack.size():
+			boolean_array[i] = (pack[byte_index] >> bit_index) & 1 != 0
+		else:
+			boolean_array[i] = false
+
+		if byte_index >= 1024:
+			break
+	
+
 func set_boolean_array_to_full():
 	var array:= get_value_as_1d_array_reference()
 	for i in range(SCREEN_SIZE):

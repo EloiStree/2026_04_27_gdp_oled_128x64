@@ -30,6 +30,10 @@ func set_texture_color_black_green_matrix():
 	texture_builder.set_color_style_as_black_green_matrix()
 func set_texture_color_flipper_orange():
 	texture_builder.set_color_style_as_flipper_orange()
+
+func set_with_packed_byte_array(pack:PackedByteArray):
+	boolean_state.set_value_with_1d_packed_byte_array(pack)
+
  
 #endregion
 
@@ -190,8 +194,5 @@ func send_integer_to_udp_target(value:int):
 	if udp_sender:
 		SSD1306UdpSendToSingleTarget.send_integer_little_endian_to_target(udp_sender.target_ip, udp_sender.target_port, value)
 
+
 #endregion
-
-
-func _on_ssd_1306_mod_code_editor_to_string_on_code_to_execute_updated(node_created: String) -> void:
-	pass # Replace with function body.
